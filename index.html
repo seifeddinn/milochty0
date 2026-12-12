@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>milochty — Our Little Universe</title>
+<meta name="description" content="A little universe, made for milochty.">
+<meta name="theme-color" content="#F7F1EB">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B7%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<!-- Reusable SVG art -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="tulip" viewBox="0 0 60 170">
+      <path d="M30 170 C31 130 28 100 30 66" stroke="#8a9a76" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+      <path d="M30 128 C8 118 4 96 12 82 C24 90 29 106 30 128Z" fill="#a3b38f"/>
+      <path d="M30 8 C13 14 7 38 15 59 C22 70 38 70 45 59 C53 38 47 14 30 8Z" fill="#C77F79"/>
+      <path d="M30 8 C26 26 26 46 30 68 C34 46 34 26 30 8Z" fill="#dc9d97"/>
+      <path d="M30 8 C19 12 13 24 15 42 C22 32 26 21 30 8Z" fill="#b46b66"/>
+      <path d="M30 8 C41 12 47 24 45 42 C38 32 34 21 30 8Z" fill="#cf8a84"/>
+    </symbol>
+    <radialGradient id="petalA" cx="50%" cy="30%" r="70%"><stop offset="0" stop-color="#f3d3cc"/><stop offset="1" stop-color="#C77F79"/></radialGradient>
+    <radialGradient id="petalB" cx="50%" cy="30%" r="70%"><stop offset="0" stop-color="#EAD6CF"/><stop offset="1" stop-color="#d9a39d"/></radialGradient>
+  </defs>
+</svg>
+
+<!-- Language switch (always visible) -->
+<header class="topbar" id="topbar">
+  <span class="brand">milochty</span>
+  <button class="lang-btn" id="langBtn" type="button" aria-label="Change language">العربية</button>
+</header>
+
+<!-- ============ SECRET GATE ============ -->
+<section class="gate" id="gate" aria-labelledby="gateTitle">
+  <div class="gate-panel gate-left"></div>
+  <div class="gate-panel gate-right"></div>
+  <div class="gate-card">
+    <div class="gate-flower" aria-hidden="true">
+      <svg viewBox="0 0 60 170"><use href="#tulip"/></svg>
+    </div>
+    <h1 id="gateTitle" class="serif" data-i18n="gate.hello">hello, milochty.</h1>
+    <p class="gate-sub" data-i18n="gate.sub">There's a little universe waiting inside.</p>
+    <form id="pinForm" autocomplete="off" novalidate>
+      <div class="pin" dir="ltr" role="group" data-i18n-aria="gate.aria" aria-label="Four digit secret code">
+        <input class="pin-in" inputmode="numeric" pattern="[0-9]*" maxlength="1" type="password" aria-label="1">
+        <input class="pin-in" inputmode="numeric" pattern="[0-9]*" maxlength="1" type="password" aria-label="2">
+        <input class="pin-in" inputmode="numeric" pattern="[0-9]*" maxlength="1" type="password" aria-label="3">
+        <input class="pin-in" inputmode="numeric" pattern="[0-9]*" maxlength="1" type="password" aria-label="4">
+      </div>
+    </form>
+    <p class="gate-msg" id="gateMsg" role="status" aria-live="polite"></p>
+    <p class="gate-hint" data-i18n="gate.hint">Hint: the month, then the day, that our story began.</p>
+  </div>
+</section>
+
+<main id="site" aria-hidden="true">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 400 400" class="rose">
+        <g transform="translate(200 200)">
+          <g class="spin-slow">
+            <ellipse rx="150" ry="62" fill="url(#petalB)" opacity=".55" transform="rotate(0)"/>
+            <ellipse rx="150" ry="62" fill="url(#petalB)" opacity=".55" transform="rotate(45)"/>
+            <ellipse rx="150" ry="62" fill="url(#petalB)" opacity=".55" transform="rotate(90)"/>
+            <ellipse rx="150" ry="62" fill="url(#petalB)" opacity=".55" transform="rotate(135)"/>
+          </g>
+          <g class="spin-rev">
+            <ellipse rx="112" ry="46" fill="url(#petalA)" opacity=".62" transform="rotate(22)"/>
+            <ellipse rx="112" ry="46" fill="url(#petalA)" opacity=".62" transform="rotate(67)"/>
+            <ellipse rx="112" ry="46" fill="url(#petalA)" opacity=".62" transform="rotate(112)"/>
+            <ellipse rx="112" ry="46" fill="url(#petalA)" opacity=".62" transform="rotate(157)"/>
+          </g>
+          <circle r="54" fill="url(#petalA)"/>
+          <circle r="30" fill="#f3d3cc" opacity=".8"/>
+          <circle r="12" fill="#C77F79"/>
+        </g>
+      </svg>
+      <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
+    </div>
+    <div class="hero-copy">
+      <p class="kicker reveal" data-i18n="hero.kicker">OUR LITTLE UNIVERSE</p>
+      <h2 class="hero-title serif reveal" data-i18n="hero.title">To milochty,
+my favorite coincidence.</h2>
+      <p class="lead reveal" data-i18n="hero.msg">A little place made only for you — to open whenever you need a reminder that you are loved.</p>
+      <p class="hero-date reveal" data-i18n="hero.date">Since 09 December 2026</p>
+      <a class="btn reveal" href="#story" data-i18n="hero.cta">Explore Our Little World</a>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="section" id="story">
+    <div class="wrap narrow">
+      <p class="kicker reveal" data-i18n="story.kicker">Our Story</p>
+      <h2 class="h2 serif reveal" data-i18n="story.title">Since our story began…</h2>
+      <p class="big-date serif reveal" dir="ltr">09 / 12 / 2026</p>
+      <div class="counter reveal" role="timer" aria-live="off">
+        <div class="cell"><b id="cDays">0</b><span data-i18n="story.days">Days</span></div>
+        <div class="cell"><b id="cHours">0</b><span data-i18n="story.hours">Hours</span></div>
+        <div class="cell"><b id="cMins">0</b><span data-i18n="story.mins">Minutes</span></div>
+        <div class="cell"><b id="cSecs">0</b><span data-i18n="story.secs">Seconds</span></div>
+      </div>
+      <p class="editorial reveal" data-i18n="story.text">Some stories begin with a grand plan. Ours began with a coincidence — small, quiet, and somehow exactly right.
+
+Since that day, ordinary moments have turned into the ones I treasure most, and every day I find one more reason to be grateful that it was you.</p>
+    </div>
+  </section>
+
+  <!-- ============ LETTER ============ -->
+  <section class="section tint" id="letter">
+    <div class="wrap narrow">
+      <p class="kicker reveal" data-i18n="letter.kicker">A Letter For You</p>
+      <div class="letter reveal" id="letterCard">
+        <button class="seal" id="openLetter" type="button" aria-expanded="false" aria-controls="letterPaper">
+          <span class="seal-heart" aria-hidden="true">♥</span>
+          <span data-i18n="letter.open">Open the letter</span>
+        </button>
+        <div class="paper" id="letterPaper">
+          <h3 class="serif letter-to" data-i18n="letter.title">To my favorite girl…</h3>
+          <p class="sr-only" id="letterFull" data-i18n="letter.body"></p>
+          <p class="letter-body" id="letterTyped" aria-hidden="true"></p>
+          <p class="letter-sign serif" data-i18n="letter.sign">Always yours,
+Seif ♡</p>
+          <button class="link-btn" id="skipLetter" type="button" data-i18n="letter.skip">Show it all</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GIFTS ============ -->
+  <section class="section" id="gifts">
+    <div class="wrap">
+      <p class="kicker reveal" data-i18n="gifts.kicker">Little Things</p>
+      <h2 class="h2 serif reveal" data-i18n="gifts.title">Three little things, just for you</h2>
+      <p class="muted reveal" data-i18n="gifts.hint">Tap a card to open it</p>
+      <div class="cards">
+        <button class="gift reveal" type="button" data-gift="flower">
+          <span class="gift-ico" aria-hidden="true"><svg viewBox="0 0 60 170"><use href="#tulip"/></svg></span>
+          <span class="gift-name serif" data-i18n="gift.flower.name">A Flower</span>
+          <span class="gift-sub" data-i18n="gift.flower.sub">for the girl who makes days bloom</span>
+        </button>
+        <button class="gift reveal" type="button" data-gift="wish">
+          <span class="gift-ico star" aria-hidden="true">✦</span>
+          <span class="gift-name serif" data-i18n="gift.wish.name">A Wish</span>
+          <span class="gift-sub" data-i18n="gift.wish.sub">a little hope, made for you</span>
+        </button>
+        <button class="gift reveal" type="button" data-gift="promise">
+          <span class="gift-ico heart" aria-hidden="true">♡</span>
+          <span class="gift-name serif" data-i18n="gift.promise.name">A Promise</span>
+          <span class="gift-sub" data-i18n="gift.promise.sub">small, quiet, and true</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FLOWERS ============ -->
+  <section class="section tint flowers" id="flowers">
+    <div class="wrap narrow center">
+      <p class="kicker reveal" data-i18n="flowers.kicker">Flowers</p>
+      <div class="bouquet reveal" id="bouquet" aria-hidden="true">
+        <svg viewBox="0 0 420 460">
+          <g class="tl" style="--d:.0s;--r:-16deg"><use href="#tulip" x="70"  y="120" width="70" height="200"/></g>
+          <g class="tl" style="--d:.25s;--r:-7deg"><use href="#tulip" x="120" y="60"  width="80" height="230"/></g>
+          <g class="tl" style="--d:.5s;--r:0deg"><use href="#tulip" x="170" y="20"  width="86" height="250"/></g>
+          <g class="tl" style="--d:.75s;--r:7deg"><use href="#tulip" x="225" y="62"  width="80" height="230"/></g>
+          <g class="tl" style="--d:1s;--r:16deg"><use href="#tulip" x="280" y="120" width="70" height="200"/></g>
+          <path d="M120 300 L300 300 L262 440 L158 440 Z" fill="#EAD6CF"/>
+          <path d="M120 300 L300 300 L292 330 L128 330 Z" fill="#C77F79" opacity=".85"/>
+          <path d="M210 330 C190 360 230 380 210 410" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <h2 class="h2 serif reveal" data-i18n="flowers.title">These flowers are for you, my love.</h2>
+    </div>
+  </section>
+
+  <!-- ============ MOMENTS ============ -->
+  <section class="section" id="moments">
+    <div class="wrap">
+      <p class="kicker reveal" data-i18n="moments.kicker">Our Moments</p>
+      <h2 class="h2 serif reveal" data-i18n="moments.title">Moments worth keeping</h2>
+      <div class="gal-tools reveal">
+        <label class="btn small" for="photoInput" data-i18n="moments.add">Add photos</label>
+        <input id="photoInput" type="file" accept="image/*" multiple hidden>
+      </div>
+      <p class="muted status" id="galStatus" role="status" aria-live="polite"></p>
+      <div class="gallery" id="gallery"></div>
+      <p class="muted center empty" id="galEmpty" data-i18n="moments.empty">No photos yet — add the first one.</p>
+    </div>
+  </section>
+
+  <!-- ============ MUSIC ============ -->
+  <section class="section tint" id="music">
+    <div class="wrap narrow">
+      <p class="kicker reveal" data-i18n="music.kicker">Our Soundtrack</p>
+      <div class="player reveal">
+        <div class="cover" id="cover" aria-hidden="true"><span>♥</span></div>
+        <div class="p-info">
+          <h3 class="serif p-title" id="songTitle"></h3>
+          <p class="muted p-artist" id="songArtist"></p>
+        </div>
+        <input class="range" id="seek" type="range" min="0" max="100" value="0" step="0.1" data-i18n-aria="music.seek" aria-label="Progress" dir="ltr">
+        <div class="p-time" dir="ltr"><span id="tNow">0:00</span><span id="tDur">0:00</span></div>
+        <div class="p-ctrl">
+          <button class="play" id="playBtn" type="button" aria-label="Play" data-i18n-aria="music.play">
+            <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+          </button>
+          <label class="vol" dir="ltr">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l5 4V6L7 10z"/><path d="M15.5 8.5a5 5 0 010 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input class="range" id="vol" type="range" min="0" max="1" step="0.01" value="0.8" data-i18n-aria="music.volume" aria-label="Volume">
+          </label>
+        </div>
+        <p class="muted status" id="musicMsg" role="status" aria-live="polite"></p>
+        <div class="p-add">
+          <label class="link-btn" for="mp3Input" data-i18n="music.upload">Add an MP3 (this device)</label>
+          <input id="mp3Input" type="file" accept="audio/*" hidden>
+        </div>
+      </div>
+      <audio id="audio" preload="none"></audio>
+    </div>
+  </section>
+
+  <!-- ============ FINALE ============ -->
+  <section class="finale" id="finale">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="wrap narrow center finale-in">
+      <p class="kicker light reveal" data-i18n="finale.kicker">Forever</p>
+      <h2 class="finale-big serif reveal" data-i18n="finale.big">You are my favorite part of every day.</h2>
+      <p class="finale-love serif reveal" data-i18n="finale.love">I love you, milochty.</p>
+      <p class="finale-sign reveal" data-i18n="finale.sign">Forever yours,
+Seif Edinne.</p>
+      <button class="btn light reveal" id="surpriseBtn" type="button" data-i18n="finale.btn">Open Your Last Surprise</button>
+    </div>
+  </section>
+</main>
+
+<!-- Gift dialog -->
+<dialog class="dlg" id="giftDlg" aria-labelledby="giftTitle">
+  <div class="dlg-in">
+    <div class="dlg-ico" id="giftIco" aria-hidden="true"></div>
+    <h3 class="serif" id="giftTitle"></h3>
+    <p id="giftText"></p>
+    <button class="btn small" type="button" data-close data-i18n="common.close">Close</button>
+  </div>
+</dialog>
+
+<!-- Lightbox -->
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <button class="lb-x" type="button" data-close aria-label="Close" data-i18n-aria="common.close">✕</button>
+  <button class="lb-nav prev" id="lbPrev" type="button" aria-label="Previous" data-i18n-aria="lb.prev">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav next" id="lbNext" type="button" aria-label="Next" data-i18n-aria="lb.next">›</button>
+  <div class="lb-bar">
+    <span id="lbCount" dir="ltr"></span>
+    <button class="link-btn light" id="lbDel" type="button" data-i18n="moments.del">Delete</button>
+  </div>
+</dialog>
+
+<!-- Final surprise -->
+<dialog class="surprise" id="surprise" aria-labelledby="sTitle">
+  <div class="hearts" id="sHearts" aria-hidden="true"></div>
+  <div class="s-in">
+    <div class="s-tulips" aria-hidden="true">
+      <svg viewBox="0 0 60 170" class="st a"><use href="#tulip"/></svg>
+      <svg viewBox="0 0 60 170" class="st b"><use href="#tulip"/></svg>
+      <svg viewBox="0 0 60 170" class="st c"><use href="#tulip"/></svg>
+    </div>
+    <h3 class="serif" id="sTitle" data-i18n="surprise.title">Every day is better with you.</h3>
+    <p data-i18n="surprise.text">This little universe is yours — open it whenever you need to remember that you are loved, today and always.</p>
+    <p class="serif s-love" data-i18n="surprise.love">I love you, milochty. ♥</p>
+    <button class="btn light small" type="button" data-close data-i18n="common.close">Close</button>
+  </div>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
